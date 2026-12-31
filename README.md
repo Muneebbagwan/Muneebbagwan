@@ -1,6 +1,6 @@
 <div align="center">
 
-# 👋 Hi, I'm Adil Patel
+# 👋 Hi, I'm Muneeb Bagwan
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Aspiring+Data+Analyst+%F0%9F%93%8A;Future+Data+Scientist+%F0%9F%A4%96;Python+%7C+SQL+%7C+PostgreSQL+%7C+Excel;Learning+Pandas+%7C+Power+BI+%F0%9F%9A%80" />
 
